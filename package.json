@@ -1,6 +1,6 @@
 {
-  "name": "oso-workflow",
-  "version": "0.3.0",
+  "name": "oso",
+  "version": "0.1.0",
   "private": true,
   "description": "Non-invasive workflow orchestration kernel for AI development capabilities.",
   "type": "module",

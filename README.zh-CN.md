@@ -1,6 +1,6 @@
 <div align="center">
 
-# OSO v0.3
+# OSO
 
 ### OpenCode · Superpowers · OmO Orchestration Layer
 
@@ -229,6 +229,10 @@ npm test
 - [架构 README](./OSO%20v0.3%20Final%20Architecture%20Specification/OSO_v0.3_README.md)
 - [文档索引与执行摘要](./OSO%20v0.3%20Final%20Architecture%20Specification/OSO_v0.3_Document_Index_and_Executive_Summary.md)
 - [工程设计总览](./OSO%20v0.3%20Final%20Architecture%20Specification/OSO_v0.3_Part18_Engineering_Design_Overview.md)
+
+## 版本说明
+
+OSO 的发布版本从 **v0.1.0** 开始。**OSO v0.3 Final Architecture Specification** 中的 `v0.3` 表示已冻结的架构与 Schema 设计版本，并不是当前工作流的发布版本。
 
 ## 许可证
 

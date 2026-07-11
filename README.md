@@ -1,6 +1,6 @@
 <div align="center">
 
-# OSO v0.3
+# OSO
 
 ### OpenCode · Superpowers · OmO Orchestration Layer
 
@@ -229,6 +229,10 @@ The frozen v0.3 architecture is included in [OSO v0.3 Final Architecture Specifi
 - [Architecture README](./OSO%20v0.3%20Final%20Architecture%20Specification/OSO_v0.3_README.md)
 - [Document index and executive summary](./OSO%20v0.3%20Final%20Architecture%20Specification/OSO_v0.3_Document_Index_and_Executive_Summary.md)
 - [Engineering design overview](./OSO%20v0.3%20Final%20Architecture%20Specification/OSO_v0.3_Part18_Engineering_Design_Overview.md)
+
+## Versioning
+
+OSO releases begin at **v0.1.0**. The `v0.3` label in **OSO v0.3 Final Architecture Specification** identifies the frozen architecture and schema design revision; it is not the release version of this workflow.
 
 ## License
 
