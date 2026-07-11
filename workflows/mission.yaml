@@ -1,0 +1,27 @@
+name: mission
+profile: mission
+stages:
+  - id: explore
+    name: Explore project and request
+    capabilities: [engineering.discovery, context.project]
+    requiresConfirmation: false
+  - id: specify
+    name: Define specification
+    capabilities: [specification.requirement]
+    requiresConfirmation: true
+  - id: design
+    name: Design implementation
+    capabilities: [specification.design, engineering.planning]
+    requiresConfirmation: true
+  - id: plan
+    name: Create executable tasks
+    capabilities: [specification.task]
+    requiresConfirmation: true
+  - id: implement
+    name: Execute implementation
+    capabilities: [execution.team]
+    requiresConfirmation: true
+  - id: verify
+    name: Verify implementation
+    capabilities: [engineering.verification]
+    requiresConfirmation: true

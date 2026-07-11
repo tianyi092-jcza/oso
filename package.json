@@ -1,0 +1,25 @@
+{
+  "name": "oso",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Non-invasive workflow orchestration kernel for AI development capabilities.",
+  "type": "module",
+  "bin": {
+    "oso": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/runtime.test.js",
+    "start": "npm run build && node dist/src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3"
+  }
+}

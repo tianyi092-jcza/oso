@@ -1,0 +1,13 @@
+name: quick
+profile: quick
+stages:
+  - id: execute
+    name: Execute change
+    capabilities: [execution.single]
+    requiresConfirmation: false
+    completionCriteria: [execution evidence]
+  - id: verify
+    name: Verify change
+    capabilities: [engineering.verification]
+    requiresConfirmation: true
+    completionCriteria: [verification evidence]

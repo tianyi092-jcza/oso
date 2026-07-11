@@ -1,0 +1,19 @@
+name: standard
+profile: standard
+stages:
+  - id: explore
+    name: Explore request
+    capabilities: [engineering.discovery]
+    requiresConfirmation: false
+  - id: design
+    name: Design solution
+    capabilities: [specification.design]
+    requiresConfirmation: true
+  - id: implement
+    name: Implement solution
+    capabilities: [execution.team]
+    requiresConfirmation: true
+  - id: verify
+    name: Verify solution
+    capabilities: [engineering.verification]
+    requiresConfirmation: true
