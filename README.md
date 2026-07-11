@@ -12,6 +12,12 @@
 
 ---
 
+## Prerequisite
+
+> **Before using the full OSO workflow, ensure the host environment already has OpenSpec, Superpowers, OmO, CodeGraph, Graphify, and the `opencode-agent-memory` project-memory plugin installed and available.**
+
+OSO coordinates these providers; it does not replace their capabilities. If one or more providers are absent, the stages that depend on them cannot produce source-backed results. This can leave a mission pending, weaken project understanding or verification, and reduce the effectiveness of the workflow. Verify all required providers before starting a Mission workflow.
+
 ## Overview
 
 OSO coordinates specialized AI development capabilities as one controlled, observable, and recoverable workflow. It is the **conductor, not another coding agent**: providers retain ownership of their work while OSO selects capabilities, transfers context, controls workflow boundaries, and recommends the next action.
